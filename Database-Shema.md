@@ -4,4 +4,4 @@ To each user is several notes and notebooks. Notes and notebooks represent a man
 
 I am a bit unsure how to resolve the issue of notebooks and notes themselves pertaining to several topics; perhaps a additional nullable foreign keys are necessary. Further research needed.
 
-[Imgur](https://i.imgur.com/y4wsCNU.png)
+![](https://i.imgur.com/y4wsCNU.png)
